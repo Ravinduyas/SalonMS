@@ -1,0 +1,77 @@
+﻿npm : npm WARN EBADENGINE 
+Unsupported engine {
+At line:1 char:1
++ npm install 
+--legacy-peer-deps > 
+install.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (npm W  
+  ARN EBADENGINE Unsuppor   
+ ted engine {:String) []    
+, RemoteException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+npm WARN EBADENGINE   
+package: 
+'@prisma/client@7.3.0',
+npm WARN EBADENGINE   
+required: { node: '^20.19 
+|| ^22.12 || >=24.0' },
+npm WARN EBADENGINE   
+current: { node: 
+'v20.13.1', npm: '10.5.2' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE 
+Unsupported engine {
+npm WARN EBADENGINE   
+package: 'prisma@7.3.0',
+npm WARN EBADENGINE   
+required: { node: '^20.19 
+|| ^22.12 || >=24.0' },
+npm WARN EBADENGINE   
+current: { node: 
+'v20.13.1', npm: '10.5.2' }
+npm WARN EBADENGINE }
+npm ERR! code 1
+npm ERR! path C:\Users\Insig
+ht\Desktop\projects\Beddlehu
+b\SaloonMS\backend\node_modu
+les\prisma
+npm ERR! command failed
+npm ERR! command 
+C:\WINDOWS\system32\cmd.exe 
+/d /s /c node 
+scripts/preinstall-entry.js
+npm ERR! ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓ
+öÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö
+ÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓ
+öÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö
+ÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓ
+öÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+npm ERR! Γöé    Prisma only 
+supports Node.js versions 
+20.19+, 22.12+, 24.0+.    
+Γöé
+npm ERR! Γöé    Please 
+upgrade your Node.js 
+version.                    
+        Γöé
+npm ERR! ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓ
+öÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö
+ÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓ
+öÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö
+ÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓ
+öÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+
+npm ERR! A complete log of 
+this run can be found in: C:
+\Users\Insight\AppData\Local
+\npm-cache\_logs\2026-01-30T
+16_34_43_623Z-debug-0.log
